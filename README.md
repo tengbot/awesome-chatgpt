@@ -239,7 +239,7 @@ Table of Contents:
 - [steedos/steedos-platform](https://github.com/steedos/steedos-platform) (★1504 JavaScript) - Steedos Platform is an open-source enterprise low-code platform that provides a powerful, flexible, and secure alternative to Salesforce for building custom business applications with minimal coding.
 - [vercel/ai-chatbot](https://github.com/vercel/ai-chatbot) (★17825 TypeScript) - A full-featured, hackable AI chatbot template built with Next.js and the AI SDK by Vercel, supporting multiple AI model providers and easy deployment.
 - [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) (★12294 TypeScript) - Open SaaS is a free, open-source SaaS app starter template built on the Wasp framework, offering a full-featured, community-driven solution with modern integrations for rapid SaaS development.
-
+- [AI Video Chat](https://aivideochat.im/) - Live face-to-face AI video and voice chat in the browser with optional camera, no sign-in required, and pay-as-you-go minutes.
 
 ### Messenger bots
 
